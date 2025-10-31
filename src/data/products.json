@@ -1,0 +1,196 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Hydrating Face Moisturizer",
+      "price": 24.99,
+      "image": "/card-img/hydrating-face-moisturizer.png",
+      "category": "moisturizer",
+      "description": "Deeply hydrating moisturizer for all skin types"
+    },
+    {
+      "id": 2,
+      "name": "Vitamin C Serum",
+      "price": 29.99,
+      "image": "/card-img/vitaminC.png",
+      "category": "serum",
+      "description": "Brightening serum with Vitamin C"
+    },
+    {
+      "id": 3,
+      "name": "Gentle Face Cleanser",
+      "price": 18.99,
+      "image": "/card-img/cleanser.png",
+      "category": "cleanser",
+      "description": "Gentle cleanser for sensitive skin"
+    },
+    {
+      "id": 4,
+      "name": "SPF 50 Sunscreen",
+      "price": 22.99,
+      "image": "/card-img/spf50.png",
+      "category": "sunscreen",
+      "description": "Lightweight sunscreen with high protection"
+    },
+    {
+      "id": 5,
+      "name": "Overnight Repair Cream",
+      "price": 34.99,
+      "image": "/card-img/overnight-repair.png",
+      "category": "moisturizer",
+      "description": "Intensive overnight treatment"
+    },
+    {
+      "id": 6,
+      "name": "Hyaluronic Acid Serum",
+      "price": 26.99,
+      "image": "/card-img/hyaluronic.png",
+      "category": "serum",
+      "description": "Plumping and hydrating serum"
+    },
+    {
+      "id": 7,
+      "name": "Matte Liquid Lipstick",
+      "price": 18.99,
+      "image": "/card-img/matte-lipstick.png",
+      "category": "makeup",
+      "description": "Long-lasting matte finish lipstick"
+    },
+    {
+      "id": 8,
+      "name": "HD Foundation",
+      "price": 32.99,
+      "image": "/card-img/hd-foundation.png",
+      "category": "makeup",
+      "description": "Flawless coverage foundation for all day wear"
+    },
+    {
+      "id": 9,
+      "name": "Volume Mascara",
+      "price": 24.99,
+      "image": "/card-img/volume-mascara.png",
+      "category": "makeup",
+      "description": "Dramatic volume and length for lashes"
+    },
+    {
+      "id": 10,
+      "name": "Blush Palette",
+      "price": 28.99,
+      "image": "/card-img/blush-palette.png",
+      "category": "makeup",
+      "description": "6 shades for perfect cheek color"
+    },
+    {
+      "id": 11,
+      "name": "Eyeshadow Quad",
+      "price": 22.99,
+      "image": "/card-img/eyeshadow-quad.png",
+      "category": "makeup",
+      "description": "Professional eyeshadow in neutral tones"
+    },
+    {
+      "id": 12,
+      "name": "Setting Spray",
+      "price": 19.99,
+      "image": "/card-img/setting-spray.png",
+      "category": "makeup",
+      "description": "Makeup setting spray for all-day hold"
+    },
+    {
+      "id": 13,
+      "name": "Repairing Hair Mask",
+      "price": 26.99,
+      "image": "/card-img/hair-mask.png",
+      "category": "hair",
+      "description": "Deep conditioning treatment for damaged hair"
+    },
+    {
+      "id": 14,
+      "name": "Volumizing Shampoo",
+      "price": 21.99,
+      "image": "/card-img/volumizing-shampoo.png",
+      "category": "hair",
+      "description": "Adds body and volume to fine hair"
+    },
+    {
+      "id": 15,
+      "name": "Heat Protectant Spray",
+      "price": 18.99,
+      "image": "/card-img/heat-protectant.png",
+      "category": "hair",
+      "description": "Protects hair from heat styling damage"
+    },
+    {
+      "id": 16,
+      "name": "Hair Growth Serum",
+      "price": 34.99,
+      "image": "/card-img/hair-growth-serum.png",
+      "category": "hair",
+      "description": "Promotes healthy hair growth and thickness"
+    },
+    {
+      "id": 17,
+      "name": "Anti-Frizz Oil",
+      "price": 27.99,
+      "image": "/card-img/anti-frizz-oil.png",
+      "category": "hair",
+      "description": "Tames frizz and adds shine"
+    },
+    {
+      "id": 18,
+      "name": "Dry Shampoo",
+      "price": 16.99,
+      "image": "/card-img/dry-shampoo.png",
+      "category": "hair",
+      "description": "Refreshes hair between washes"
+    },
+    {
+      "id": 19,
+      "name": "Lavender Body Wash",
+      "price": 14.99,
+      "image": "/card-img/lavender-body-wash.png",
+      "category": "bath&body",
+      "description": "Calming lavender-scented body wash"
+    },
+    {
+      "id": 20,
+      "name": "Shea Body Butter",
+      "price": 22.99,
+      "image": "/card-img/body-butter.png",
+      "category": "bath&body",
+      "description": "Rich moisturizing body butter"
+    },
+    {
+      "id": 21,
+      "name": "Bath Bombs Set",
+      "price": 18.99,
+      "image": "/card-img/bath-bombs.png",
+      "category": "bath&body",
+      "description": "Set of 6 colorful bath bombs"
+    },
+    {
+      "id": 22,
+      "name": "Exfoliating Body Scrub",
+      "price": 19.99,
+      "image": "/card-img/body-scrub.png",
+      "category": "bath&body",
+      "description": "Sugar scrub for smooth, glowing skin"
+    },
+    {
+      "id": 23,
+      "name": "Hand Cream Trio",
+      "price": 24.99,
+      "image": "/card-img/hand-cream.png",
+      "category": "bath&body",
+      "description": "Nourishing hand cream in 3 scents"
+    },
+    {
+      "id": 24,
+      "name": "Shower Gel Collection",
+      "price": 28.99,
+      "image": "/card-img/shower-gel.png",
+      "category": "bath&body",
+      "description": "Luxury shower gels in 4 fragrances"
+    }
+  ]
+}
